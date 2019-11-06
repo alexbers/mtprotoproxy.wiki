@@ -29,8 +29,6 @@ This instruction is valid on Linux with systemd (most modern OSes including Ubun
     User=tgproxy
     Group=tgproxy
     Restart=on-failure
-    StartLimitBurst=3
-    StartLimitInterval=60s
 
 [Install]
     WantedBy=multi-user.target
