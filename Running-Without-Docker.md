@@ -1,6 +1,6 @@
 The proxy can be started without Docker (for advanced users)
 
-## Starting Without Docker
+## Single Starting
 
 1. `git clone -b stable https://github.com/alexbers/mtprotoproxy.git; cd mtprotoproxy`
 2. *(optional, recommended)* edit *config.py*, set **PORT**, **USERS** and **AD_TAG**
