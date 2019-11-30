@@ -27,6 +27,7 @@ This instruction is valid on Linux with systemd (most modern OSes including Ubun
 [Service]
     ExecStart=/opt/mtprotoproxy/mtprotoproxy.py
     AmbientCapabilities=CAP_NET_BIND_SERVICE
+    LimitNOFILE=infinity
     User=tgproxy
     Group=tgproxy
     Restart=on-failure
