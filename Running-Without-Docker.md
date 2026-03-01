@@ -25,7 +25,7 @@ This instruction is valid on Linux with systemd (most modern OSes including Ubun
     Wants=network-online.target
 
 [Service]
-    ExecStart=/opt/mtprotoproxy/mtprotoproxy.py
+    ExecStart=/usr/bin/python3 /opt/mtprotoproxy/mtprotoproxy.py
     AmbientCapabilities=CAP_NET_BIND_SERVICE
     LimitNOFILE=infinity
     User=tgproxy
